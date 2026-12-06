@@ -15,7 +15,7 @@
     "namespace": "woodwork"
   },
   "dependencies": {
-    "@museumwnf/viewer-core": "^2.37.0",
+    "@museumwnf/viewer-core": "^2.38.0",
     "@museumwnf/viewer-i18n": "^7.1.0",
     "@museumwnf/viewer-layout": "^3.99.0",
     "@museumwnf/woodwork-data": "^1.0.33",
